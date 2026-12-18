@@ -7,5 +7,5 @@
 <p align="center">
   I compete in CTFs as <code>zennova</code> or <code>aurelyte</code>.
   <br>
-  Digital forensics · Linux-based analysis · Web security
+  Cyber Practitioner
 </p>
