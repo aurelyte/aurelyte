@@ -15,8 +15,6 @@ Sometimes I’m the one [leaving clues](https://github.com/aurelyte/Soal-GCW2.0)
 
 ### On my CachyOS desktop
 
-<img src="assets/icons/terminal.svg" width="20" alt=""> **[Python scripts](https://github.com/aurelyte/python-scripts)** · I write small solvers, glue commands together with Bash and Fish on Linux, and run challenges in Docker Compose.
-
 <img src="assets/icons/graph.svg" width="20" alt=""> **[ERD Maker](https://erd-maker.pages.dev/)** · I built a diagram editor that keeps your schema in the browser. The [engine](https://github.com/aurelyte/erd-maker) is Go compiled to WebAssembly.
 
 <img src="assets/icons/watch.svg" width="20" alt=""> **[Midnight Meridian](https://github.com/aurelyte/POS-System-ColProj)** · I used React, Express, and PostgreSQL to build a watch shop’s checkout. One fun edge case was a second partial return on the same receipt.
