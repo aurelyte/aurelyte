@@ -1,6 +1,6 @@
 ![zennova — Cyber Practitioner. Three silhouettes cross a windblown ridge under an amber eclipse.](assets/arrakis.gif)
 
-I’m **Muhamad Ibnu Rafic**. I go by **zennova** and **aurelyte** in CTFs.
+I’m **Muhamad Ibnu Rafic**. I go by **zennova** or **aurelyte** in CTFs.
 
 Somewhere between what happened and what remains is where my curiosity lives.
 
