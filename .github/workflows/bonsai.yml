@@ -1,0 +1,47 @@
+name: Tend the windowsill
+
+on:
+  schedule:
+    - cron: '23 20 * * *' # 03:23 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bonsai-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  grow:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Grow the seasonal tree
+        uses: egorthinks/git-bonsai@d968719b0071aba5aeec8373019ddf70214af706 # adaptive crop
+        with:
+          user: aurelyte
+          season: auto
+          output-dir: output
+          commit: 'false'
+
+      - name: Place the wind loop on the windowsill
+        run: |
+          if ! command -v magick && ! command -v convert; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends imagemagick
+          fi
+          bash .github/windowsill.sh
+
+      - name: Save changed artwork
+        run: |
+          git add -- output/bonsai.{svg,png,gif} output/bonsai-growth.gif output/windowsill.gif
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh the windowsill bonsai'
+          git push
